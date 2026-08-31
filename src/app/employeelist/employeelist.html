@@ -1,0 +1,33 @@
+<h1>Employee List</h1>
+
+<table>
+
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Department</th>
+      <th>Role</th>
+      <th>Join Date</th>
+      
+    </tr>
+  </thead>
+
+  <tbody>
+
+    @for (emp of employees$; track emp.id) {
+
+      <tr>
+        <td>{{ emp.id }}</td>
+        <td>{{ emp.name }}</td>
+        <td>{{ emp.department }}</td>
+        <td>{{ emp.role }}</td>
+        <td>{{ emp.joinDate }}</td>
+        
+      </tr>
+
+    }
+
+  </tbody>
+
+</table>
